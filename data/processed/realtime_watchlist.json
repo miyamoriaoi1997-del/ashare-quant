@@ -1,0 +1,16 @@
+{
+  "kind": "ashare_watchlist",
+  "items": [
+    {
+      "code": "600000",
+      "action": "watch_buy",
+      "reason": "trend_pullback_rebound",
+      "buy_above": 11.874,
+      "stop_loss": 11.28,
+      "target_1": 12.824,
+      "target_2": 13.655,
+      "position_fraction": 0.1,
+      "holding": false
+    }
+  ]
+}
